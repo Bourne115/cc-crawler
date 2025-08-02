@@ -1,0 +1,24 @@
+2025-08-02 15:07:03 | PERF | bet365_get_matches | 耗时: 0.003s | {'league': 'EPL'}
+2025-08-02 15:07:03 | PERF | crawler_task_matches | 耗时: 0.011s | {'site': 'bet365', 'league': 'EPL'}
+2025-08-02 15:07:08 | PERF | pinnacle_get_matches | 耗时: 4.905s | {'league': 'EPL'}
+2025-08-02 15:07:08 | PERF | crawler_task_matches | 耗时: 4.905s | {'site': 'pinnacle', 'league': 'EPL'}
+2025-08-02 15:13:13 | PERF | bet365_get_matches | 耗时: 0.002s | {'league': 'EPL'}
+2025-08-02 15:13:13 | PERF | crawler_task_matches | 耗时: 0.008s | {'site': 'bet365', 'league': 'EPL'}
+2025-08-02 15:13:18 | PERF | pinnacle_get_matches | 耗时: 4.772s | {'league': 'EPL'}
+2025-08-02 15:13:18 | PERF | crawler_task_matches | 耗时: 4.772s | {'site': 'pinnacle', 'league': 'EPL'}
+2025-08-02 15:18:13 | PERF | williamhill_get_matches | 耗时: 300.145s | {'league': 'EPL'}
+2025-08-02 15:18:13 | PERF | crawler_task_matches | 耗时: 300.145s | {'site': 'williamhill', 'league': 'EPL'}
+2025-08-02 15:20:48 | PERF | bet365_get_matches | 耗时: 0.002s | {'league': 'EPL'}
+2025-08-02 15:20:48 | PERF | crawler_task_matches | 耗时: 0.008s | {'site': 'bet365', 'league': 'EPL'}
+2025-08-02 15:20:54 | PERF | pinnacle_get_matches | 耗时: 6.153s | {'league': 'EPL'}
+2025-08-02 15:20:54 | PERF | crawler_task_matches | 耗时: 6.154s | {'site': 'pinnacle', 'league': 'EPL'}
+2025-08-02 15:25:48 | PERF | williamhill_get_matches | 耗时: 300.174s | {'league': 'EPL'}
+2025-08-02 15:25:48 | PERF | crawler_task_matches | 耗时: 300.175s | {'site': 'williamhill', 'league': 'EPL'}
+2025-08-02 16:12:02 | PERF | bet365_get_matches | 耗时: 0.008s | {'league': 'EPL'}
+2025-08-02 16:12:02 | PERF | crawler_task_matches | 耗时: 0.010s | {'site': 'bet365', 'league': 'EPL'}
+2025-08-02 16:12:06 | PERF | pinnacle_get_matches | 耗时: 4.160s | {'league': 'EPL'}
+2025-08-02 16:12:06 | PERF | crawler_task_matches | 耗时: 4.160s | {'site': 'pinnacle', 'league': 'EPL'}
+2025-08-02 16:19:06 | PERF | bet365_get_matches | 耗时: 0.009s | {'league': 'EPL'}
+2025-08-02 16:19:06 | PERF | crawler_task_matches | 耗时: 0.011s | {'site': 'bet365', 'league': 'EPL'}
+2025-08-02 16:19:09 | PERF | pinnacle_get_matches | 耗时: 2.781s | {'league': 'EPL'}
+2025-08-02 16:19:09 | PERF | crawler_task_matches | 耗时: 2.781s | {'site': 'pinnacle', 'league': 'EPL'}

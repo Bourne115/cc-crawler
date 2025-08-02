@@ -1,0 +1,21 @@
+2025-08-02 15:07:03 | INFO     | bet365 | 模拟获取Bet365 EPL联赛数据...
+2025-08-02 15:07:03 | INFO     | bet365 | Bet365获取 EPL 联赛数据: 3 场比赛
+2025-08-02 15:07:08 | INFO     | pinnacle | Pinnacle EPL: 原始 0 -> 处理后 0 场比赛
+2025-08-02 15:13:13 | INFO     | bet365 | 模拟获取Bet365 EPL联赛数据...
+2025-08-02 15:13:13 | INFO     | bet365 | Bet365获取 EPL 联赛数据: 3 场比赛
+2025-08-02 15:13:18 | INFO     | pinnacle | Pinnacle EPL: 原始 0 -> 处理后 0 场比赛
+2025-08-02 15:18:13 | ERROR    | williamhill | Chrome WebDriver初始化失败: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2025-08-02 15:18:13 | ERROR    | williamhill | 无法获取William Hill联赛页面: https://sports.williamhill.com/betting/en-gb/football/england/premier-league
+2025-08-02 15:20:48 | INFO     | bet365 | 模拟获取Bet365 EPL联赛数据...
+2025-08-02 15:20:48 | INFO     | bet365 | Bet365获取 EPL 联赛数据: 3 场比赛
+2025-08-02 15:20:54 | INFO     | pinnacle | Pinnacle EPL: 原始 0 -> 处理后 0 场比赛
+2025-08-02 15:25:48 | ERROR    | williamhill | Chrome WebDriver初始化失败: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2025-08-02 15:25:48 | ERROR    | williamhill | 无法获取William Hill联赛页面: https://sports.williamhill.com/betting/en-gb/football/england/premier-league
+2025-08-02 16:12:02 | INFO     | bet365 | 模拟获取Bet365 EPL联赛数据...
+2025-08-02 16:12:02 | INFO     | bet365 | Bet365获取 EPL 联赛数据: 3 场比赛
+2025-08-02 16:12:06 | INFO     | pinnacle | Pinnacle EPL: 原始 0 -> 处理后 0 场比赛
+2025-08-02 16:19:06 | INFO     | bet365 | 模拟获取Bet365 EPL联赛数据...
+2025-08-02 16:19:06 | INFO     | bet365 | Bet365获取 EPL 联赛数据: 3 场比赛
+2025-08-02 16:19:09 | INFO     | pinnacle | Pinnacle EPL: 原始 0 -> 处理后 0 场比赛

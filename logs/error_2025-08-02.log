@@ -1,0 +1,2289 @@
+2025-08-02 09:46:11 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Manchester City: 数据库未初始化 | {}
+2025-08-02 09:46:11 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Arsenal: 数据库未初始化 | {}
+2025-08-02 09:46:11 | ERROR    | core.features.team_analyzer:analyze_team_form:105 | 分析球队状态失败 Manchester City: 数据库未初始化 | {}
+2025-08-02 09:46:11 | ERROR    | core.features.team_analyzer:analyze_team_form:105 | 分析球队状态失败 Manchester City: 数据库未初始化 | {}
+2025-08-02 09:46:11 | ERROR    | core.features.team_analyzer:analyze_team_form:105 | 分析球队状态失败 Arsenal: 数据库未初始化 | {}
+2025-08-02 10:03:04 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: 数据库未初始化 | {}
+2025-08-02 10:03:15 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 10:03:15 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 10:10:30 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.feature_pipeline:get_pipeline_stats:325 | 获取管道统计失败: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Test_Team_1: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Test_Team_2: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_45: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_3: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_23: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_5: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_18: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_8: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_25: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_38: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_27: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_10: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_47: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_16: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_30: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_39: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_14: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_37: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_17: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_41: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_40: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_4: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_49: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_46: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_44: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_50: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_12: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_6: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_11: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_19: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_20: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_31: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_26: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_24: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_43: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_32: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_29: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_34: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_21: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_35: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_2: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_1: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_22: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_42: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_7: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_33: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_15: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_28: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_13: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_48: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_9: 数据库未初始化 | {}
+2025-08-02 10:10:30 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Team_36: 数据库未初始化 | {}
+2025-08-02 02:49:30 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:30 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:33 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:33 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:36 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:36 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:39 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:39 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:43 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:43 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:47 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:47 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:52 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:49:52 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:50:01 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:50:01 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:50:16 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:50:16 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:50:44 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:50:44 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:51:38 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:51:38 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:52:41 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:52:41 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:53:43 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:53:43 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:54:46 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:54:46 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:55:49 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:55:49 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:56:51 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:56:51 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:57:54 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:57:54 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:58:56 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 02:58:56 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:00:01 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:00:01 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:01:04 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:01:04 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:02:06 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:02:06 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:03:09 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:03:09 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:04:11 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:04:11 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:05:14 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:05:14 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:06:16 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:06:16 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:07:19 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:07:19 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:08:21 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:08:21 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:09:24 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:09:24 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:07 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:07 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:10 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:10 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:13 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:13 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:16 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:16 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:19 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:19 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:23 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:23 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:29 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:29 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:37 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:37 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:53 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:31:53 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:32:21 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:32:21 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:33:14 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:33:14 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:34:17 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:34:17 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:35:19 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:35:19 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:36:22 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:36:22 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:37:24 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:37:24 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:38:27 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:38:27 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:39:29 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:39:29 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:40:32 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:40:32 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:41:34 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:41:34 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:42:37 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:42:37 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:43:39 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:43:39 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:44:42 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:44:42 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:45:45 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:45:45 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:46:47 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:46:47 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:47:50 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:47:50 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:48:52 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:48:52 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:49:55 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:49:55 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:50:57 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:50:57 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:52:00 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:52:00 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:53:02 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:53:02 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:54:07 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:54:07 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:55:09 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:55:09 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:56:12 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:56:12 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:57:14 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:57:14 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:58:17 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:58:17 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:59:19 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 03:59:19 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:00:22 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:00:22 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:01:24 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:01:24 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:02:27 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:02:27 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:03:29 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:03:29 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:04:32 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:04:32 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:05:34 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:05:34 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:06:37 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:06:37 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:07:40 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:07:40 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:08:43 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:08:43 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:09:46 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:09:46 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:10:49 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:10:49 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:19:08 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:19:08 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:20:11 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:20:11 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:36:00 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:36:00 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:37:02 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:37:02 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:38:04 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:38:04 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:39:07 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:39:07 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:55:07 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 04:55:07 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:11:07 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:11:07 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:12:09 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:12:09 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:13:12 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:13:12 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:14:14 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:14:14 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:15:17 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:15:17 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:16:19 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:16:19 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:17:21 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:17:21 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:18:24 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:18:24 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:19:26 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:19:26 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:20:29 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:20:29 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:21:31 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:21:31 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:22:33 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:22:33 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:23:36 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:23:36 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:24:38 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:24:38 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:25:40 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:25:40 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:26:43 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:26:43 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:27:45 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:27:45 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:28:48 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:28:48 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:29:50 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:29:50 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:30:52 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:30:52 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:31:55 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:31:55 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:32:57 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:32:57 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:34:00 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:34:00 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:35:02 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:35:02 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:36:05 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:36:05 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:37:07 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:37:07 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:38:10 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:38:10 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:39:13 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:39:13 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:40:15 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:40:15 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:04 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:04 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:07 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:07 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:09 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:09 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:13 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:13 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:16 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:16 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:21 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:21 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:27 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:27 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:36 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:36 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:52 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:43:52 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:44:21 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:44:21 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:45:15 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:45:15 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:26 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:26 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:29 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:29 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:32 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:32 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:35 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:35 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:39 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:39 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:44 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:44 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:50 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:50 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:59 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:46:59 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:47:15 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:47:15 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:47:43 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:47:43 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:49:52 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:49:52 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:49:54 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:49:54 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:49:57 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:49:57 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:00 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:00 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:03 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:03 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:07 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:07 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:13 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:13 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:22 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:22 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:38 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 05:50:38 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 06:09:30 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:30 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:33 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:33 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:35 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:35 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:38 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:38 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:42 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:42 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:46 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:46 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:53 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:09:53 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:10:02 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:10:02 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:10:17 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:10:17 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:10:45 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:10:45 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:11:59 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:11:59 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:01 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:01 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:04 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:04 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:07 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:07 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:11 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:11 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:16 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:16 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:22 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:22 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:31 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:31 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:46 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:12:46 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:13:14 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:13:14 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:02 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:02 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:06 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:06 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:09 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:09 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:12 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:12 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:15 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:15 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:45 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:45 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:48 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:48 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:51 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:51 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:54 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:54 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:58 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:14:58 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:15:02 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:15:02 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:15:08 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:15:08 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:15:18 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:15:18 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.errors.DuplicateTable) relation "idx_league_season" already exists
+
+[SQL: CREATE INDEX idx_league_season ON team_stats (league_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/f405) | {}
+2025-08-02 06:18:35 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:35 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:35 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:18:35 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:18:38 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:38 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:38 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:18:38 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:18:41 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:41 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:41 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:18:41 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:18:44 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:44 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:44 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:18:44 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:18:49 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:49 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:49 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:18:49 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:18:53 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:53 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:53 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:18:53 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:18:59 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:59 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:18:59 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:18:59 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:19:08 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:19:08 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:19:08 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:19:08 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:19:23 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:19:23 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:19:23 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:19:23 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:19:52 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:19:52 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:19:52 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:19:52 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:20:46 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:20:46 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:20:46 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:20:46 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:29:21 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:21 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:21 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:29:21 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:29:24 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:24 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:24 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:29:24 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:29:27 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:27 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:27 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:29:27 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:29:30 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:30 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:30 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:29:30 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:29:33 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:33 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:33 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:29:33 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:29:38 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:38 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:38 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:29:38 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:29:43 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:43 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:43 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:29:43 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:29:52 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:52 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:29:52 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:29:52 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:30:07 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:30:07 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:30:07 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:30:07 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:30:36 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:30:36 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:30:36 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:30:36 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:31:30 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:31:30 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:31:30 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:31:30 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:32:32 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:32:32 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:32:32 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:32:32 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:33:35 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:33:35 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:33:35 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:33:35 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:34:37 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:34:37 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:34:37 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:34:37 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:35:40 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:35:40 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:35:40 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:35:40 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:36:42 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:36:42 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:36:42 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:36:42 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:37:46 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:37:46 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:37:46 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:37:46 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:38:49 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:38:49 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:38:49 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:38:49 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:39:52 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:39:52 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:39:52 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:39:52 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:40:55 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:40:55 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:40:55 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:40:55 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:42:00 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:00 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:00 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:42:01 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:42:03 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:03 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:03 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:42:03 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:42:06 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:06 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:06 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:42:06 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:42:09 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:09 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:09 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:42:09 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:42:12 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:12 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:12 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:42:12 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:42:16 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:16 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:16 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:42:16 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:42:22 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:22 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:22 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:42:22 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:42:31 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:31 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:31 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:42:31 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:42:47 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:47 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:42:47 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:42:47 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:43:15 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:43:15 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:43:15 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:43:15 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:44:09 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:44:09 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:44:09 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:44:09 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:45:12 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:45:12 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:45:12 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:45:12 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:48:00 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:00 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:00 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:48:00 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:48:03 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:03 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:03 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:48:03 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:48:06 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:06 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:06 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:48:06 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:48:09 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:09 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:09 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:48:09 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:48:12 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:12 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:12 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:48:12 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:48:16 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:16 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:16 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:48:16 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:48:22 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:22 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:22 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:48:22 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:48:31 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:31 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:31 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:48:31 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:48:46 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:46 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:48:46 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:48:46 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:49:15 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:49:15 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:49:15 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:49:15 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:50:08 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:50:08 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:50:08 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:50:08 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:51:11 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:51:11 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:51:11 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:51:11 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 06:52:14 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:52:14 | ERROR    | core.database.connection:health_check:164 | 数据库健康检查失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 06:52:14 | ERROR    | __main__:check_system_health:482 | ❌ 数据库连接失败 | {}
+2025-08-02 06:52:14 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 15:06:26 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 15:06:26 | ERROR    | __main__:main:623 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | {}
+2025-08-02 15:06:47 | ERROR    | core.database.connection:init_redis:100 | Redis初始化失败: Authentication required. | {}
+2025-08-02 15:06:47 | ERROR    | __main__:main:623 | 程序运行失败: Authentication required. | {}
+2025-08-02 15:07:03 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 15:07:03 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 15:07:03 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}
+2025-08-02 15:13:13 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 15:13:13 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 15:13:13 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}
+2025-08-02 15:18:13 | ERROR    | core.crawlers.base_crawler:_init_selenium_driver:94 | Chrome WebDriver初始化失败: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+ | {'crawler': True, 'site': 'williamhill'}
+2025-08-02 15:18:13 | ERROR    | core.crawlers.williamhill_crawler:get_matches:69 | 无法获取William Hill联赛页面: https://sports.williamhill.com/betting/en-gb/football/england/premier-league | {'crawler': True, 'site': 'williamhill'}
+2025-08-02 15:18:13 | ERROR    | __main__:run_comprehensive_test:192 | 全面测试失败: 1 (of 3) futures unfinished | {}
+2025-08-02 15:20:23 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 15:20:23 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 15:20:23 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}
+2025-08-02 15:20:23 | ERROR    | __main__:main:613 | 未知模式: crawl | {}
+2025-08-02 15:20:48 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 15:20:48 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 15:20:48 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}
+2025-08-02 15:25:48 | ERROR    | core.crawlers.base_crawler:_init_selenium_driver:94 | Chrome WebDriver初始化失败: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+ | {'crawler': True, 'site': 'williamhill'}
+2025-08-02 15:25:48 | ERROR    | core.crawlers.williamhill_crawler:get_matches:69 | 无法获取William Hill联赛页面: https://sports.williamhill.com/betting/en-gb/football/england/premier-league | {'crawler': True, 'site': 'williamhill'}
+2025-08-02 15:25:48 | ERROR    | __main__:main:623 | 程序运行失败: 1 (of 3) futures unfinished | {}
+2025-08-02 16:12:02 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 16:12:02 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 16:12:02 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}
+2025-08-02 16:19:05 | ERROR    | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化失败 leisu: Can't instantiate abstract class LeisuCrawler with abstract method get_live_scores | {}
+2025-08-02 16:19:05 | ERROR    | core.crawlers.crawler_engine:initialize:198 | 工作器初始化失败 leisu: Can't instantiate abstract class LeisuCrawler with abstract method get_live_scores | {}
+2025-08-02 16:19:06 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 16:19:06 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 16:19:06 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}

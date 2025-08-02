@@ -1,0 +1,38 @@
+2025-08-01 15:19:28 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:353 | ======================================================================
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:354 | 🏈 竞彩数据爬虫系统 - Phase 2 核心功能版
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:355 | ======================================================================
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:356 | 🌍 环境: development
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:357 | 🐛 调试模式: True
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:358 | 💾 数据库: localhost:5432
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:359 | 🔴 Redis: localhost:6379
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:360 | 🕷️ 爬虫并发: 16
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:361 | 🔗 代理池: 禁用
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:362 | 🎯 目标联赛: EPL, LA_LIGA, BUNDESLIGA, SERIE_A, LIGUE_1
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:363 | ======================================================================
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:364 | 🚀 Phase 2 新增功能:
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:365 |   ✨ 多网站采集引擎
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:366 |   ✨ 智能代理池管理
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:367 |   ✨ 数据质量验证和清洗
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:368 |   ✨ 多源数据聚合
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:369 |   ✨ 高级重试和错误处理
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:370 | 🧠 Phase 3 特征工程:
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:371 |   🎯 ELO评分系统
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:372 |   📈 球队状态分析
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:373 |   🔍 历史对战分析
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:374 |   ⚙️ 特征提取管道
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:375 |   🚀 AI模型数据接口
+2025-08-01 15:19:28 | INFO     | __main__:show_system_info:376 | ======================================================================
+2025-08-01 15:19:28 | INFO     | __main__:main:415 | 🔧 初始化数据库连接...
+2025-08-01 15:19:28 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-08-01 15:19:28 | ERROR    | __main__:main:486 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)

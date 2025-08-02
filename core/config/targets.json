@@ -1,0 +1,193 @@
+{
+  "betting_sites": {
+    "bet365": {
+      "name": "Bet365",
+      "base_url": "https://www.bet365.com",
+      "enabled": true,
+      "priority": 1,
+      "rate_limit": {
+        "requests_per_minute": 30,
+        "delay_range": [2, 5]
+      },
+      "endpoints": {
+        "football": "/sport/football",
+        "odds_api": "/api/odds",
+        "live_scores": "/api/live"
+      },
+      "anti_bot": {
+        "use_selenium": true,
+        "headless": true,
+        "user_agents_rotation": true,
+        "proxy_required": true
+      },
+      "data_mapping": {
+        "match_id_selector": ".match-item",
+        "home_team_selector": ".home-team",
+        "away_team_selector": ".away-team",
+        "odds_selector": ".odds-value"
+      }
+    },
+    "williamhill": {
+      "name": "William Hill", 
+      "base_url": "https://sports.williamhill.com",
+      "enabled": true,
+      "priority": 2,
+      "rate_limit": {
+        "requests_per_minute": 20,
+        "delay_range": [3, 6]
+      },
+      "endpoints": {
+        "football": "/betting/en-gb/football",
+        "odds_api": "/api/v2/odds",
+        "live_scores": "/api/v2/live"
+      },
+      "anti_bot": {
+        "use_selenium": true,
+        "headless": true,
+        "user_agents_rotation": true,
+        "proxy_required": true
+      },
+      "data_mapping": {
+        "match_id_selector": ".event-row",
+        "home_team_selector": ".team-home", 
+        "away_team_selector": ".team-away",
+        "odds_selector": ".price"
+      }
+    },
+    "pinnacle": {
+      "name": "Pinnacle",
+      "base_url": "https://www.pinnacle.com",
+      "enabled": true,
+      "priority": 3,
+      "rate_limit": {
+        "requests_per_minute": 60,
+        "delay_range": [1, 3]
+      },
+      "endpoints": {
+        "football": "/en/soccer",
+        "odds_api": "/api/v1/odds",
+        "live_scores": "/api/v1/fixtures"
+      },
+      "anti_bot": {
+        "use_selenium": false,
+        "headless": true,
+        "user_agents_rotation": true,
+        "proxy_required": false
+      },
+      "data_mapping": {
+        "match_id_selector": ".match-row",
+        "home_team_selector": ".participant-home",
+        "away_team_selector": ".participant-away", 
+        "odds_selector": ".odds"
+      }
+    },
+    "leisu": {
+      "name": "雷速体育",
+      "base_url": "https://www.leisu.com",
+      "enabled": true,
+      "priority": 4,
+      "rate_limit": {
+        "requests_per_minute": 40,
+        "delay_range": [2, 4]
+      },
+      "endpoints": {
+        "football": "/football",
+        "live": "/live", 
+        "data_api": "/api/data",
+        "search": "/search"
+      },
+      "anti_bot": {
+        "use_selenium": false,
+        "headless": true,
+        "user_agents_rotation": true,
+        "proxy_required": false
+      },
+      "data_mapping": {
+        "match_container": ".match-item, .game-item",
+        "home_team": ".home-team, .team-home",
+        "away_team": ".away-team, .team-away",
+        "match_time": ".match-time, .game-time",
+        "league_name": ".league-name, .competition",
+        "odds_selector": ".odds, .handicap"
+      }
+    }
+  },
+  
+  "leagues": {
+    "EPL": {
+      "name": "Premier League",
+      "country": "England",
+      "season": "2023-24",
+      "api_id": "epl",
+      "priority": 1,
+      "active": true
+    },
+    "LA_LIGA": {
+      "name": "La Liga",
+      "country": "Spain", 
+      "season": "2023-24",
+      "api_id": "primera-division",
+      "priority": 2,
+      "active": true
+    },
+    "BUNDESLIGA": {
+      "name": "Bundesliga",
+      "country": "Germany",
+      "season": "2023-24", 
+      "api_id": "bundesliga",
+      "priority": 3,
+      "active": true
+    },
+    "SERIE_A": {
+      "name": "Serie A",
+      "country": "Italy",
+      "season": "2023-24",
+      "api_id": "serie-a",
+      "priority": 4,
+      "active": true
+    },
+    "LIGUE_1": {
+      "name": "Ligue 1",
+      "country": "France",
+      "season": "2023-24",
+      "api_id": "ligue-1",
+      "priority": 5,
+      "active": true
+    }
+  },
+
+  "markets": {
+    "match_winner": {
+      "name": "Match Winner",
+      "options": ["home", "draw", "away"],
+      "priority": 1
+    },
+    "total_goals": {
+      "name": "Total Goals",
+      "options": ["over_2_5", "under_2_5", "over_1_5", "under_1_5"],
+      "priority": 2
+    },
+    "both_teams_score": {
+      "name": "Both Teams to Score",
+      "options": ["yes", "no"],
+      "priority": 3
+    },
+    "asian_handicap": {
+      "name": "Asian Handicap",
+      "options": ["home_handicap", "away_handicap"],
+      "priority": 4
+    }
+  },
+
+  "proxy_config": {
+    "enabled": false,
+    "pool_size": 50,
+    "sources": [
+      "https://www.proxy-list.download/api/v1/get?type=http",
+      "https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt"
+    ],
+    "validation_url": "http://httpbin.org/ip",
+    "timeout": 10,
+    "max_retries": 3
+  }
+} 

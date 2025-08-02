@@ -1,0 +1,60 @@
+[tool.poetry]
+name = "cc-crawler"
+version = "0.1.0"
+description = "竞彩数据爬虫系统 - 为AI预测提供数据支撑"
+authors = ["qile <caowenpeng66@163.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+# 爬虫核心
+scrapy = "^2.11.0"
+selenium = "^4.15.0"
+requests = "^2.31.0"
+beautifulsoup4 = "^4.12.0"
+lxml = "^4.9.0"
+# 数据处理
+pandas = "^2.1.0"
+numpy = "^1.24.0"
+# 数据库
+sqlalchemy = "^2.0.0"
+psycopg2-binary = "^2.9.0"
+alembic = "^1.12.0"
+# 缓存和队列
+redis = "^5.0.0"
+celery = "^5.3.0"
+# API框架
+fastapi = "^0.104.0"
+uvicorn = "^0.24.0"
+pydantic = "^2.5.0"
+# 配置和工具
+pydantic-settings = "^2.1.0"
+python-dotenv = "^1.0.0"
+loguru = "^0.7.0"
+fake-useragent = "^1.4.0"
+schedule = "^1.2.0"
+aiohttp = "^3.12.15"
+asyncpg = "^0.30.0"
+psutil = "^7.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+pytest-asyncio = "^0.21.0"
+black = "^23.9.0"
+isort = "^5.12.0"
+ipython = "^8.17.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+
+[tool.isort]
+profile = "black"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

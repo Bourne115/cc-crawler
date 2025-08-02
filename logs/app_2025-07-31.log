@@ -1,0 +1,107 @@
+2025-07-31 11:50:06 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:271 | ======================================================================
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:272 | 🏈 竞彩数据爬虫系统 - Phase 2 核心功能版
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:273 | ======================================================================
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:274 | 🌍 环境: development
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:275 | 🐛 调试模式: True
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:276 | 💾 数据库: localhost:5432
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:277 | 🔴 Redis: localhost:6379
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:278 | 🕷️ 爬虫并发: 16
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:279 | 🔗 代理池: 禁用
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:280 | 🎯 目标联赛: EPL, LA_LIGA, BUNDESLIGA, SERIE_A, LIGUE_1
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:281 | ======================================================================
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:282 | 🚀 Phase 2 新增功能:
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:283 |   ✨ 多网站采集引擎
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:284 |   ✨ 智能代理池管理
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:285 |   ✨ 数据质量验证和清洗
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:286 |   ✨ 多源数据聚合
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:287 |   ✨ 高级重试和错误处理
+2025-07-31 11:50:06 | INFO     | __main__:show_system_info:288 | ======================================================================
+2025-07-31 11:50:06 | INFO     | __main__:main:327 | 🔧 初始化数据库连接...
+2025-07-31 11:50:07 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: No module named 'asyncpg'
+2025-07-31 11:50:07 | ERROR    | __main__:main:378 | 程序运行失败: No module named 'asyncpg'
+2025-07-31 11:57:28 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-07-31 11:57:28 | INFO     | core.crawlers.crawler_engine:initialize:178 | 初始化多网站采集引擎...
+2025-07-31 11:57:28 | INFO     | core.crawlers.crawler_engine:initialize:86 | 爬虫工作器初始化成功: bet365
+2025-07-31 11:57:28 | INFO     | core.crawlers.crawler_engine:initialize:194 | 工作器初始化成功: bet365
+2025-07-31 11:57:28 | INFO     | core.crawlers.crawler_engine:initialize:199 | 采集引擎初始化完成，活跃工作器: 1
+2025-07-31 12:03:40 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-07-31 12:03:40 | INFO     | core.crawlers.crawler_engine:initialize:178 | 初始化多网站采集引擎...
+2025-07-31 12:03:40 | INFO     | core.crawlers.crawler_engine:initialize:86 | 爬虫工作器初始化成功: bet365
+2025-07-31 12:03:40 | INFO     | core.crawlers.crawler_engine:initialize:194 | 工作器初始化成功: bet365
+2025-07-31 12:03:40 | INFO     | core.crawlers.crawler_engine:initialize:199 | 采集引擎初始化完成，活跃工作器: 1
+2025-07-31 12:03:40 | INFO     | core.crawlers.crawler_engine:execute_tasks_parallel:230 | 开始并行执行 1 个任务，最大并发: 1
+2025-07-31 12:03:40 | INFO     | core.crawlers.bet365_crawler:get_matches:44 | 模拟获取Bet365 EPL联赛数据...
+2025-07-31 12:03:40 | INFO     | core.crawlers.bet365_crawler:get_matches:49 | Bet365获取 EPL 联赛数据: 3 场比赛
+2025-07-31 12:03:40 | INFO     | core.monitoring.logger:log_performance:115 | PERF | bet365_get_matches | 耗时: 0.000s | {'league': 'EPL'}
+2025-07-31 12:03:40 | INFO     | core.monitoring.logger:log_performance:115 | PERF | crawler_task_matches | 耗时: 0.000s | {'site': 'bet365', 'league': 'EPL'}
+2025-07-31 12:03:40 | INFO     | core.crawlers.crawler_engine:execute_tasks_parallel:255 | 任务完成: bet365_EPL_matches, 状态: completed
+2025-07-31 13:39:09 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:271 | ======================================================================
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:272 | 🏈 竞彩数据爬虫系统 - Phase 2 核心功能版
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:273 | ======================================================================
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:274 | 🌍 环境: development
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:275 | 🐛 调试模式: True
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:276 | 💾 数据库: localhost:5432
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:277 | 🔴 Redis: localhost:6379
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:278 | 🕷️ 爬虫并发: 16
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:279 | 🔗 代理池: 禁用
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:280 | 🎯 目标联赛: EPL, LA_LIGA, BUNDESLIGA, SERIE_A, LIGUE_1
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:281 | ======================================================================
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:282 | 🚀 Phase 2 新增功能:
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:283 |   ✨ 多网站采集引擎
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:284 |   ✨ 智能代理池管理
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:285 |   ✨ 数据质量验证和清洗
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:286 |   ✨ 多源数据聚合
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:287 |   ✨ 高级重试和错误处理
+2025-07-31 13:39:09 | INFO     | __main__:show_system_info:288 | ======================================================================
+2025-07-31 13:39:09 | INFO     | __main__:main:327 | 🔧 初始化数据库连接...
+2025-07-31 13:39:10 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-07-31 13:39:10 | ERROR    | __main__:main:378 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-07-31 13:39:18 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:271 | ======================================================================
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:272 | 🏈 竞彩数据爬虫系统 - Phase 2 核心功能版
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:273 | ======================================================================
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:274 | 🌍 环境: development
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:275 | 🐛 调试模式: True
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:276 | 💾 数据库: localhost:5432
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:277 | 🔴 Redis: localhost:6379
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:278 | 🕷️ 爬虫并发: 16
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:279 | 🔗 代理池: 禁用
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:280 | 🎯 目标联赛: EPL, LA_LIGA, BUNDESLIGA, SERIE_A, LIGUE_1
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:281 | ======================================================================
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:282 | 🚀 Phase 2 新增功能:
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:283 |   ✨ 多网站采集引擎
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:284 |   ✨ 智能代理池管理
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:285 |   ✨ 数据质量验证和清洗
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:286 |   ✨ 多源数据聚合
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:287 |   ✨ 高级重试和错误处理
+2025-07-31 13:39:18 | INFO     | __main__:show_system_info:288 | ======================================================================
+2025-07-31 13:39:18 | INFO     | __main__:main:327 | 🔧 初始化数据库连接...
+2025-07-31 13:39:18 | ERROR    | core.database.connection:init_database:78 | 数据库初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-07-31 13:39:18 | ERROR    | __main__:main:378 | 程序运行失败: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-07-31 14:08:44 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Manchester City: 数据库未初始化
+2025-07-31 14:08:44 | ERROR    | core.features.elo_rating_system:_load_team_rating_from_db:113 | 加载球队评分失败 Arsenal: 数据库未初始化
+2025-07-31 14:08:44 | ERROR    | core.features.team_analyzer:analyze_team_form:105 | 分析球队状态失败 Manchester City: 数据库未初始化
+2025-07-31 14:08:44 | ERROR    | core.features.team_analyzer:analyze_team_form:105 | 分析球队状态失败 Manchester City: 数据库未初始化
+2025-07-31 14:08:44 | ERROR    | core.features.team_analyzer:analyze_team_form:105 | 分析球队状态失败 Arsenal: 数据库未初始化
