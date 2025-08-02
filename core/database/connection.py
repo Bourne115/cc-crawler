@@ -97,8 +97,8 @@ class DatabaseManager:
             logger.info(f"Redis连接初始化成功: {settings.redis.host}:{settings.redis.port}")
             
         except Exception as e:
-            logger.error(f"Redis初始化失败: {str(e)}")
-            raise
+            logger.warning(f"Redis初始化失败: {str(e)}，将使用内存存储")
+            self._redis_client = None
     
     @contextmanager
     def get_session(self) -> Generator:

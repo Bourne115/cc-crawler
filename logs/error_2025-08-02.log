@@ -2287,3 +2287,35 @@ connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection re
 2025-08-02 16:19:06 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
 2025-08-02 16:19:06 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
 2025-08-02 16:19:06 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}
+2025-08-02 16:59:04 | ERROR    | core.database.connection:init_redis:100 | Redis初始化失败: Authentication required. | {}
+2025-08-02 16:59:04 | ERROR    | __main__:main:623 | 程序运行失败: Authentication required. | {}
+2025-08-02 16:59:33 | ERROR    | __main__:check_system_health:488 | ❌ Redis连接失败 | {}
+2025-08-02 16:59:33 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序 | {}
+2025-08-02 17:00:45 | ERROR    | core.crawlers.crawler_engine:initialize:92 | 爬虫工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given | {}
+2025-08-02 17:00:45 | ERROR    | core.crawlers.crawler_engine:initialize:232 | 工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given | {}
+2025-08-02 17:00:46 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 17:00:46 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 17:00:46 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}
+2025-08-02 17:00:46 | ERROR    | __main__:main:618 | 程序运行失败: name 'time' is not defined | {}
+2025-08-02 17:01:36 | ERROR    | core.crawlers.crawler_engine:initialize:92 | 爬虫工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given | {}
+2025-08-02 17:01:36 | ERROR    | core.crawlers.crawler_engine:initialize:232 | 工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given | {}
+2025-08-02 17:01:37 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 17:01:37 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 17:01:37 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}
+2025-08-02 17:01:37 | ERROR    | __main__:main:619 | 程序运行失败: name 'time' is not defined | {}
+2025-08-02 17:02:52 | ERROR    | core.crawlers.crawler_engine:initialize:92 | 爬虫工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given | {}
+2025-08-02 17:02:52 | ERROR    | core.crawlers.crawler_engine:initialize:232 | 工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given | {}
+2025-08-02 17:02:53 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 17:02:53 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 17:02:53 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}
+2025-08-02 17:02:53 | ERROR    | __main__:main:620 | 程序运行失败: name 'time' is not defined | {}
+2025-08-02 17:03:36 | ERROR    | core.crawlers.crawler_engine:initialize:92 | 爬虫工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given | {}
+2025-08-02 17:03:36 | ERROR    | core.crawlers.crawler_engine:initialize:232 | 工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given | {}
+2025-08-02 17:03:37 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 17:03:37 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 17:03:37 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}
+2025-08-02 17:03:37 | ERROR    | __main__:main:618 | 程序运行失败: name 'time' is not defined | {}
+2025-08-02 17:07:05 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 17:07:05 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1') | {}
+2025-08-02 17:07:05 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid' | {}
+2025-08-02 17:07:05 | ERROR    | __main__:main:618 | 程序运行失败: name 'time' is not defined | {}

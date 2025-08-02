@@ -26,7 +26,7 @@ class LeisuCrawler(BaseCrawler, RetryMixin):
     
     def __init__(self, site_config: Dict[str, Any]):
         super().__init__("leisu", site_config)
-        self.logger = get_logger("crawler.leisu")
+        self.logger = get_logger()
         
         # 雷速体育特定配置
         self.base_url = "https://www.leisu.com"

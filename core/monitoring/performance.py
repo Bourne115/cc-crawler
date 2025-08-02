@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 
 from core.monitoring.logger import get_logger
 
-logger = get_logger("monitoring.performance")
+logger = get_logger()
 
 @contextmanager
 def log_performance(operation_name: str, **context):

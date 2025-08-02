@@ -9,6 +9,8 @@ import signal
 import sys
 from pathlib import Path
 import json
+import time
+from datetime import datetime, timedelta, timezone
 
 # 添加项目根目录到Python路径
 project_root = Path(__file__).parent
@@ -374,7 +376,6 @@ class CrawlerManager:
                     self._log_crawling_stats(results, aggregated_matches)
                     
                     # 5. 等待下次采集
-                    import time
                     time.sleep(self.settings.target_sites.prematch_odds_interval * 60)
                 
                 except KeyboardInterrupt:
@@ -382,7 +383,6 @@ class CrawlerManager:
                     break
                 except Exception as e:
                     self.logger.error(f"采集周期异常: {str(e)}")
-                    import time
                     time.sleep(60)  # 出错后等待1分钟
         
         finally:
@@ -471,25 +471,20 @@ def show_system_info():
 def check_system_health():
     """检查系统健康状态"""
     logger = get_logger()
-    
     try:
         # 检查数据库连接
         health_status = db_manager.health_check()
-        
         if health_status["database"]:
             logger.info("✅ 数据库连接正常")
         else:
             logger.error("❌ 数据库连接失败")
             return False
-        
         if health_status["redis"]:
             logger.info("✅ Redis连接正常")
         else:
-            logger.error("❌ Redis连接失败")
-            return False
-        
+            logger.warning("⚠️ Redis连接失败，将以无缓存模式运行")
+            # 不再return False，允许继续
         return True
-        
     except Exception as e:
         logger.error(f"系统健康检查失败: {str(e)}")
         return False

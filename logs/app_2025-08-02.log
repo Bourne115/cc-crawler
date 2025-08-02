@@ -10523,3 +10523,553 @@ connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection re
 2025-08-02 16:19:09 | INFO     | core.monitoring.logger:log_performance:115 | PERF | pinnacle_get_matches | 耗时: 2.781s | {'league': 'EPL'}
 2025-08-02 16:19:09 | INFO     | core.monitoring.logger:log_performance:115 | PERF | crawler_task_matches | 耗时: 2.781s | {'site': 'pinnacle', 'league': 'EPL'}
 2025-08-02 16:19:09 | INFO     | core.crawlers.crawler_engine:execute_tasks_parallel:257 | 任务完成: pinnacle_EPL_matches, 状态: completed
+2025-08-02 16:59:04 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:439 | ======================================================================
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:440 | 🏈 竞彩数据爬虫系统 - Phase 2 核心功能版
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:441 | ======================================================================
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:442 | 🌍 环境: development
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:443 | 🐛 调试模式: True
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:444 | 💾 数据库: localhost:5432
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:445 | 🔴 Redis: localhost:6379
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:446 | 🕷️ 爬虫并发: 16
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:447 | 🔗 代理池: 禁用
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:448 | 🎯 目标联赛: EPL, LA_LIGA, BUNDESLIGA, SERIE_A, LIGUE_1
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:449 | ======================================================================
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:450 | 🚀 Phase 2 新增功能:
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:451 |   ✨ 多网站采集引擎
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:452 |   ✨ 智能代理池管理
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:453 |   ✨ 数据质量验证和清洗
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:454 |   ✨ 多源数据聚合
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:455 |   ✨ 高级重试和错误处理
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:456 | 🧠 Phase 3 特征工程:
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:457 |   🎯 ELO评分系统
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:458 |   📈 球队状态分析
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:459 |   🔍 历史对战分析
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:460 |   ⚙️ 特征提取管道
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:461 |   🚀 AI模型数据接口
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:462 | ⚡ Phase 4 系统优化:
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:463 |   📊 性能监控系统
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:464 |   💾 智能缓存管理
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:465 |   🔍 查询性能优化
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:466 |   🧪 系统压力测试
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:467 |   🏥 健康状态检查
+2025-08-02 16:59:04 | INFO     | __main__:show_system_info:468 | ======================================================================
+2025-08-02 16:59:04 | INFO     | __main__:main:507 | 🔧 初始化数据库连接...
+2025-08-02 16:59:04 | INFO     | core.database.connection:init_database:73 | 数据库表创建成功
+2025-08-02 16:59:04 | INFO     | core.database.connection:init_database:75 | 数据库连接初始化成功: localhost:5432
+2025-08-02 16:59:04 | ERROR    | core.database.connection:init_redis:100 | Redis初始化失败: Authentication required.
+2025-08-02 16:59:04 | ERROR    | __main__:main:623 | 程序运行失败: Authentication required.
+2025-08-02 16:59:33 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:439 | ======================================================================
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:440 | 🏈 竞彩数据爬虫系统 - Phase 2 核心功能版
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:441 | ======================================================================
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:442 | 🌍 环境: development
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:443 | 🐛 调试模式: True
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:444 | 💾 数据库: localhost:5432
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:445 | 🔴 Redis: localhost:6379
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:446 | 🕷️ 爬虫并发: 16
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:447 | 🔗 代理池: 禁用
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:448 | 🎯 目标联赛: EPL, LA_LIGA, BUNDESLIGA, SERIE_A, LIGUE_1
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:449 | ======================================================================
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:450 | 🚀 Phase 2 新增功能:
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:451 |   ✨ 多网站采集引擎
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:452 |   ✨ 智能代理池管理
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:453 |   ✨ 数据质量验证和清洗
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:454 |   ✨ 多源数据聚合
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:455 |   ✨ 高级重试和错误处理
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:456 | 🧠 Phase 3 特征工程:
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:457 |   🎯 ELO评分系统
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:458 |   📈 球队状态分析
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:459 |   🔍 历史对战分析
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:460 |   ⚙️ 特征提取管道
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:461 |   🚀 AI模型数据接口
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:462 | ⚡ Phase 4 系统优化:
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:463 |   📊 性能监控系统
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:464 |   💾 智能缓存管理
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:465 |   🔍 查询性能优化
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:466 |   🧪 系统压力测试
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:467 |   🏥 健康状态检查
+2025-08-02 16:59:33 | INFO     | __main__:show_system_info:468 | ======================================================================
+2025-08-02 16:59:33 | INFO     | __main__:main:507 | 🔧 初始化数据库连接...
+2025-08-02 16:59:33 | INFO     | core.database.connection:init_database:73 | 数据库表创建成功
+2025-08-02 16:59:33 | INFO     | core.database.connection:init_database:75 | 数据库连接初始化成功: localhost:5432
+2025-08-02 16:59:33 | WARNING  | core.database.connection:init_redis:100 | Redis初始化失败: Authentication required.，将使用内存存储
+2025-08-02 16:59:33 | INFO     | __main__:check_system_health:480 | ✅ 数据库连接正常
+2025-08-02 16:59:33 | ERROR    | __main__:check_system_health:488 | ❌ Redis连接失败
+2025-08-02 16:59:33 | ERROR    | __main__:main:512 | 系统健康检查失败，退出程序
+2025-08-02 17:00:45 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:439 | ======================================================================
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:440 | 🏈 竞彩数据爬虫系统 - Phase 2 核心功能版
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:441 | ======================================================================
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:442 | 🌍 环境: development
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:443 | 🐛 调试模式: True
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:444 | 💾 数据库: localhost:5432
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:445 | 🔴 Redis: localhost:6379
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:446 | 🕷️ 爬虫并发: 16
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:447 | 🔗 代理池: 禁用
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:448 | 🎯 目标联赛: EPL, LA_LIGA, BUNDESLIGA, SERIE_A, LIGUE_1
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:449 | ======================================================================
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:450 | 🚀 Phase 2 新增功能:
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:451 |   ✨ 多网站采集引擎
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:452 |   ✨ 智能代理池管理
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:453 |   ✨ 数据质量验证和清洗
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:454 |   ✨ 多源数据聚合
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:455 |   ✨ 高级重试和错误处理
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:456 | 🧠 Phase 3 特征工程:
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:457 |   🎯 ELO评分系统
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:458 |   📈 球队状态分析
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:459 |   🔍 历史对战分析
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:460 |   ⚙️ 特征提取管道
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:461 |   🚀 AI模型数据接口
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:462 | ⚡ Phase 4 系统优化:
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:463 |   📊 性能监控系统
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:464 |   💾 智能缓存管理
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:465 |   🔍 查询性能优化
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:466 |   🧪 系统压力测试
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:467 |   🏥 健康状态检查
+2025-08-02 17:00:45 | INFO     | __main__:show_system_info:468 | ======================================================================
+2025-08-02 17:00:45 | INFO     | __main__:main:502 | 🔧 初始化数据库连接...
+2025-08-02 17:00:45 | INFO     | core.database.connection:init_database:73 | 数据库表创建成功
+2025-08-02 17:00:45 | INFO     | core.database.connection:init_database:75 | 数据库连接初始化成功: localhost:5432
+2025-08-02 17:00:45 | WARNING  | core.database.connection:init_redis:100 | Redis初始化失败: Authentication required.，将使用内存存储
+2025-08-02 17:00:45 | INFO     | __main__:check_system_health:478 | ✅ 数据库连接正常
+2025-08-02 17:00:45 | WARNING  | __main__:check_system_health:485 | ⚠️ Redis连接失败，将以无缓存模式运行
+2025-08-02 17:00:45 | INFO     | __main__:initialize_system:73 | 🚀 Phase 2: 初始化核心功能系统...
+2025-08-02 17:00:45 | INFO     | __main__:initialize_system:83 | 🕷️ 初始化多网站采集引擎...
+2025-08-02 17:00:45 | INFO     | core.crawlers.crawler_engine:initialize:214 | 初始化多网站采集引擎...
+2025-08-02 17:00:45 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: bet365
+2025-08-02 17:00:45 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: bet365
+2025-08-02 17:00:45 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: williamhill
+2025-08-02 17:00:45 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: williamhill
+2025-08-02 17:00:45 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: pinnacle
+2025-08-02 17:00:45 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: pinnacle
+2025-08-02 17:00:45 | ERROR    | core.crawlers.crawler_engine:initialize:92 | 爬虫工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given
+2025-08-02 17:00:45 | ERROR    | core.crawlers.crawler_engine:initialize:232 | 工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given
+2025-08-02 17:00:45 | INFO     | core.crawlers.crawler_engine:initialize:235 | 采集引擎初始化完成，活跃工作器: 3
+2025-08-02 17:00:45 | INFO     | __main__:initialize_system:89 | 🧠 初始化特征工程系统...
+2025-08-02 17:00:45 | INFO     | __main__:_initialize_feature_system:103 |   📊 初始化ELO评分系统...
+2025-08-02 17:00:45 | INFO     | __main__:_initialize_feature_system:111 |   ✅ ELO系统就绪: {'cached_ratings': 0, 'base_rating': 1500.0, 'home_advantage': 100.0}
+2025-08-02 17:00:45 | INFO     | __main__:_initialize_feature_system:115 |   ✅ 特征管道就绪: {'total_matches_with_features': 0, 'features_processed_last_7_days': 0, 'max_workers': 4, 'pipeline_status': 'active'}
+2025-08-02 17:00:45 | INFO     | __main__:initialize_system:93 | ⚡ 初始化性能优化系统...
+2025-08-02 17:00:45 | INFO     | __main__:_initialize_optimization_system:124 |   📊 初始化性能监控...
+2025-08-02 17:00:46 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-08-02 17:00:46 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-08-02 17:00:46 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid'
+2025-08-02 17:00:46 | INFO     | __main__:_initialize_optimization_system:126 |   ✅ 系统健康分数: 70
+2025-08-02 17:00:46 | INFO     | __main__:_initialize_optimization_system:130 |   ✅ 缓存系统就绪: 命中率 0%
+2025-08-02 17:00:46 | INFO     | __main__:_initialize_optimization_system:134 |   ✅ 查询优化器就绪: 已分析 0 个查询
+2025-08-02 17:00:46 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.ActiveSqlTransaction) CREATE INDEX CONCURRENTLY cannot run inside a transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_matches_date ON matches(match_date)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:00:46 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_matches_teams ON matches(home_team_id, away_team_id)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:00:46 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_odds_match ON odds_data(match_id)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:00:46 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_features_computed ON match_features(computed_at)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:00:46 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_team_stats_season ON team_stats(team_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:00:46 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:263 | ANALYZE失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: ANALYZE]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:00:46 | INFO     | __main__:_show_system_status:148 | ============================================================
+2025-08-02 17:00:46 | INFO     | __main__:_show_system_status:149 | 📊 Phase 2 系统状态
+2025-08-02 17:00:46 | INFO     | __main__:_show_system_status:150 | ============================================================
+2025-08-02 17:00:46 | INFO     | __main__:_show_system_status:151 | 🎯 活跃爬虫工作器: 3
+2025-08-02 17:00:46 | INFO     | __main__:_show_system_status:156 |   🟢 bet365: 可靠性 1.00
+2025-08-02 17:00:46 | INFO     | __main__:_show_system_status:156 |   🟢 williamhill: 可靠性 1.00
+2025-08-02 17:00:46 | INFO     | __main__:_show_system_status:156 |   🟢 pinnacle: 可靠性 1.00
+2025-08-02 17:00:46 | INFO     | __main__:_show_system_status:166 | ============================================================
+2025-08-02 17:00:46 | INFO     | __main__:main:526 | 📡 运行单次数据采集...
+2025-08-02 17:00:46 | ERROR    | __main__:main:618 | 程序运行失败: name 'time' is not defined
+2025-08-02 17:01:36 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:440 | ======================================================================
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:441 | 🏈 竞彩数据爬虫系统 - Phase 2 核心功能版
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:442 | ======================================================================
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:443 | 🌍 环境: development
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:444 | 🐛 调试模式: True
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:445 | 💾 数据库: localhost:5432
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:446 | 🔴 Redis: localhost:6379
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:447 | 🕷️ 爬虫并发: 16
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:448 | 🔗 代理池: 禁用
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:449 | 🎯 目标联赛: EPL, LA_LIGA, BUNDESLIGA, SERIE_A, LIGUE_1
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:450 | ======================================================================
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:451 | 🚀 Phase 2 新增功能:
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:452 |   ✨ 多网站采集引擎
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:453 |   ✨ 智能代理池管理
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:454 |   ✨ 数据质量验证和清洗
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:455 |   ✨ 多源数据聚合
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:456 |   ✨ 高级重试和错误处理
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:457 | 🧠 Phase 3 特征工程:
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:458 |   🎯 ELO评分系统
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:459 |   📈 球队状态分析
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:460 |   🔍 历史对战分析
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:461 |   ⚙️ 特征提取管道
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:462 |   🚀 AI模型数据接口
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:463 | ⚡ Phase 4 系统优化:
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:464 |   📊 性能监控系统
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:465 |   💾 智能缓存管理
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:466 |   🔍 查询性能优化
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:467 |   🧪 系统压力测试
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:468 |   🏥 健康状态检查
+2025-08-02 17:01:36 | INFO     | __main__:show_system_info:469 | ======================================================================
+2025-08-02 17:01:36 | INFO     | __main__:main:503 | 🔧 初始化数据库连接...
+2025-08-02 17:01:36 | INFO     | core.database.connection:init_database:73 | 数据库表创建成功
+2025-08-02 17:01:36 | INFO     | core.database.connection:init_database:75 | 数据库连接初始化成功: localhost:5432
+2025-08-02 17:01:36 | WARNING  | core.database.connection:init_redis:100 | Redis初始化失败: Authentication required.，将使用内存存储
+2025-08-02 17:01:36 | INFO     | __main__:check_system_health:479 | ✅ 数据库连接正常
+2025-08-02 17:01:36 | WARNING  | __main__:check_system_health:486 | ⚠️ Redis连接失败，将以无缓存模式运行
+2025-08-02 17:01:36 | INFO     | __main__:initialize_system:74 | 🚀 Phase 2: 初始化核心功能系统...
+2025-08-02 17:01:36 | INFO     | __main__:initialize_system:84 | 🕷️ 初始化多网站采集引擎...
+2025-08-02 17:01:36 | INFO     | core.crawlers.crawler_engine:initialize:214 | 初始化多网站采集引擎...
+2025-08-02 17:01:36 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: bet365
+2025-08-02 17:01:36 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: bet365
+2025-08-02 17:01:36 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: williamhill
+2025-08-02 17:01:36 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: williamhill
+2025-08-02 17:01:36 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: pinnacle
+2025-08-02 17:01:36 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: pinnacle
+2025-08-02 17:01:36 | ERROR    | core.crawlers.crawler_engine:initialize:92 | 爬虫工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given
+2025-08-02 17:01:36 | ERROR    | core.crawlers.crawler_engine:initialize:232 | 工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given
+2025-08-02 17:01:36 | INFO     | core.crawlers.crawler_engine:initialize:235 | 采集引擎初始化完成，活跃工作器: 3
+2025-08-02 17:01:36 | INFO     | __main__:initialize_system:90 | 🧠 初始化特征工程系统...
+2025-08-02 17:01:36 | INFO     | __main__:_initialize_feature_system:104 |   📊 初始化ELO评分系统...
+2025-08-02 17:01:36 | INFO     | __main__:_initialize_feature_system:112 |   ✅ ELO系统就绪: {'cached_ratings': 0, 'base_rating': 1500.0, 'home_advantage': 100.0}
+2025-08-02 17:01:36 | INFO     | __main__:_initialize_feature_system:116 |   ✅ 特征管道就绪: {'total_matches_with_features': 0, 'features_processed_last_7_days': 0, 'max_workers': 4, 'pipeline_status': 'active'}
+2025-08-02 17:01:36 | INFO     | __main__:initialize_system:94 | ⚡ 初始化性能优化系统...
+2025-08-02 17:01:36 | INFO     | __main__:_initialize_optimization_system:125 |   📊 初始化性能监控...
+2025-08-02 17:01:37 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-08-02 17:01:37 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-08-02 17:01:37 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid'
+2025-08-02 17:01:37 | INFO     | __main__:_initialize_optimization_system:127 |   ✅ 系统健康分数: 70
+2025-08-02 17:01:37 | INFO     | __main__:_initialize_optimization_system:131 |   ✅ 缓存系统就绪: 命中率 0%
+2025-08-02 17:01:37 | INFO     | __main__:_initialize_optimization_system:135 |   ✅ 查询优化器就绪: 已分析 0 个查询
+2025-08-02 17:01:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.ActiveSqlTransaction) CREATE INDEX CONCURRENTLY cannot run inside a transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_matches_date ON matches(match_date)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:01:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_matches_teams ON matches(home_team_id, away_team_id)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:01:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_odds_match ON odds_data(match_id)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:01:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_features_computed ON match_features(computed_at)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:01:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_team_stats_season ON team_stats(team_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:01:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:263 | ANALYZE失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: ANALYZE]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:01:37 | INFO     | __main__:_show_system_status:149 | ============================================================
+2025-08-02 17:01:37 | INFO     | __main__:_show_system_status:150 | 📊 Phase 2 系统状态
+2025-08-02 17:01:37 | INFO     | __main__:_show_system_status:151 | ============================================================
+2025-08-02 17:01:37 | INFO     | __main__:_show_system_status:152 | 🎯 活跃爬虫工作器: 3
+2025-08-02 17:01:37 | INFO     | __main__:_show_system_status:157 |   🟢 bet365: 可靠性 1.00
+2025-08-02 17:01:37 | INFO     | __main__:_show_system_status:157 |   🟢 williamhill: 可靠性 1.00
+2025-08-02 17:01:37 | INFO     | __main__:_show_system_status:157 |   🟢 pinnacle: 可靠性 1.00
+2025-08-02 17:01:37 | INFO     | __main__:_show_system_status:167 | ============================================================
+2025-08-02 17:01:37 | INFO     | __main__:main:527 | 📡 运行单次数据采集...
+2025-08-02 17:01:37 | ERROR    | __main__:main:619 | 程序运行失败: name 'time' is not defined
+2025-08-02 17:02:52 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:441 | ======================================================================
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:442 | 🏈 竞彩数据爬虫系统 - Phase 2 核心功能版
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:443 | ======================================================================
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:444 | 🌍 环境: development
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:445 | 🐛 调试模式: True
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:446 | 💾 数据库: localhost:5432
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:447 | 🔴 Redis: localhost:6379
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:448 | 🕷️ 爬虫并发: 16
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:449 | 🔗 代理池: 禁用
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:450 | 🎯 目标联赛: EPL, LA_LIGA, BUNDESLIGA, SERIE_A, LIGUE_1
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:451 | ======================================================================
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:452 | 🚀 Phase 2 新增功能:
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:453 |   ✨ 多网站采集引擎
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:454 |   ✨ 智能代理池管理
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:455 |   ✨ 数据质量验证和清洗
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:456 |   ✨ 多源数据聚合
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:457 |   ✨ 高级重试和错误处理
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:458 | 🧠 Phase 3 特征工程:
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:459 |   🎯 ELO评分系统
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:460 |   📈 球队状态分析
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:461 |   🔍 历史对战分析
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:462 |   ⚙️ 特征提取管道
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:463 |   🚀 AI模型数据接口
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:464 | ⚡ Phase 4 系统优化:
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:465 |   📊 性能监控系统
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:466 |   💾 智能缓存管理
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:467 |   🔍 查询性能优化
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:468 |   🧪 系统压力测试
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:469 |   🏥 健康状态检查
+2025-08-02 17:02:52 | INFO     | __main__:show_system_info:470 | ======================================================================
+2025-08-02 17:02:52 | INFO     | __main__:main:504 | 🔧 初始化数据库连接...
+2025-08-02 17:02:52 | INFO     | core.database.connection:init_database:73 | 数据库表创建成功
+2025-08-02 17:02:52 | INFO     | core.database.connection:init_database:75 | 数据库连接初始化成功: localhost:5432
+2025-08-02 17:02:52 | WARNING  | core.database.connection:init_redis:100 | Redis初始化失败: Authentication required.，将使用内存存储
+2025-08-02 17:02:52 | INFO     | __main__:check_system_health:480 | ✅ 数据库连接正常
+2025-08-02 17:02:52 | WARNING  | __main__:check_system_health:487 | ⚠️ Redis连接失败，将以无缓存模式运行
+2025-08-02 17:02:52 | INFO     | __main__:initialize_system:75 | 🚀 Phase 2: 初始化核心功能系统...
+2025-08-02 17:02:52 | INFO     | __main__:initialize_system:85 | 🕷️ 初始化多网站采集引擎...
+2025-08-02 17:02:52 | INFO     | core.crawlers.crawler_engine:initialize:214 | 初始化多网站采集引擎...
+2025-08-02 17:02:52 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: bet365
+2025-08-02 17:02:52 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: bet365
+2025-08-02 17:02:52 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: williamhill
+2025-08-02 17:02:52 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: williamhill
+2025-08-02 17:02:52 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: pinnacle
+2025-08-02 17:02:52 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: pinnacle
+2025-08-02 17:02:52 | ERROR    | core.crawlers.crawler_engine:initialize:92 | 爬虫工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given
+2025-08-02 17:02:52 | ERROR    | core.crawlers.crawler_engine:initialize:232 | 工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given
+2025-08-02 17:02:52 | INFO     | core.crawlers.crawler_engine:initialize:235 | 采集引擎初始化完成，活跃工作器: 3
+2025-08-02 17:02:52 | INFO     | __main__:initialize_system:91 | 🧠 初始化特征工程系统...
+2025-08-02 17:02:52 | INFO     | __main__:_initialize_feature_system:105 |   📊 初始化ELO评分系统...
+2025-08-02 17:02:52 | INFO     | __main__:_initialize_feature_system:113 |   ✅ ELO系统就绪: {'cached_ratings': 0, 'base_rating': 1500.0, 'home_advantage': 100.0}
+2025-08-02 17:02:52 | INFO     | __main__:_initialize_feature_system:117 |   ✅ 特征管道就绪: {'total_matches_with_features': 0, 'features_processed_last_7_days': 0, 'max_workers': 4, 'pipeline_status': 'active'}
+2025-08-02 17:02:52 | INFO     | __main__:initialize_system:95 | ⚡ 初始化性能优化系统...
+2025-08-02 17:02:52 | INFO     | __main__:_initialize_optimization_system:126 |   📊 初始化性能监控...
+2025-08-02 17:02:53 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-08-02 17:02:53 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-08-02 17:02:53 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid'
+2025-08-02 17:02:53 | INFO     | __main__:_initialize_optimization_system:128 |   ✅ 系统健康分数: 70
+2025-08-02 17:02:53 | INFO     | __main__:_initialize_optimization_system:132 |   ✅ 缓存系统就绪: 命中率 0%
+2025-08-02 17:02:53 | INFO     | __main__:_initialize_optimization_system:136 |   ✅ 查询优化器就绪: 已分析 0 个查询
+2025-08-02 17:02:53 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.ActiveSqlTransaction) CREATE INDEX CONCURRENTLY cannot run inside a transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_matches_date ON matches(match_date)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:02:53 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_matches_teams ON matches(home_team_id, away_team_id)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:02:53 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_odds_match ON odds_data(match_id)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:02:53 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_features_computed ON match_features(computed_at)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:02:53 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_team_stats_season ON team_stats(team_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:02:53 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:263 | ANALYZE失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: ANALYZE]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:02:53 | INFO     | __main__:_show_system_status:150 | ============================================================
+2025-08-02 17:02:53 | INFO     | __main__:_show_system_status:151 | 📊 Phase 2 系统状态
+2025-08-02 17:02:53 | INFO     | __main__:_show_system_status:152 | ============================================================
+2025-08-02 17:02:53 | INFO     | __main__:_show_system_status:153 | 🎯 活跃爬虫工作器: 3
+2025-08-02 17:02:53 | INFO     | __main__:_show_system_status:158 |   🟢 bet365: 可靠性 1.00
+2025-08-02 17:02:53 | INFO     | __main__:_show_system_status:158 |   🟢 williamhill: 可靠性 1.00
+2025-08-02 17:02:53 | INFO     | __main__:_show_system_status:158 |   🟢 pinnacle: 可靠性 1.00
+2025-08-02 17:02:53 | INFO     | __main__:_show_system_status:168 | ============================================================
+2025-08-02 17:02:53 | INFO     | __main__:main:528 | 📡 运行单次数据采集...
+2025-08-02 17:02:53 | ERROR    | __main__:main:620 | 程序运行失败: name 'time' is not defined
+2025-08-02 17:03:36 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:439 | ======================================================================
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:440 | 🏈 竞彩数据爬虫系统 - Phase 2 核心功能版
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:441 | ======================================================================
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:442 | 🌍 环境: development
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:443 | 🐛 调试模式: True
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:444 | 💾 数据库: localhost:5432
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:445 | 🔴 Redis: localhost:6379
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:446 | 🕷️ 爬虫并发: 16
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:447 | 🔗 代理池: 禁用
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:448 | 🎯 目标联赛: EPL, LA_LIGA, BUNDESLIGA, SERIE_A, LIGUE_1
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:449 | ======================================================================
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:450 | 🚀 Phase 2 新增功能:
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:451 |   ✨ 多网站采集引擎
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:452 |   ✨ 智能代理池管理
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:453 |   ✨ 数据质量验证和清洗
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:454 |   ✨ 多源数据聚合
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:455 |   ✨ 高级重试和错误处理
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:456 | 🧠 Phase 3 特征工程:
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:457 |   🎯 ELO评分系统
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:458 |   📈 球队状态分析
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:459 |   🔍 历史对战分析
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:460 |   ⚙️ 特征提取管道
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:461 |   🚀 AI模型数据接口
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:462 | ⚡ Phase 4 系统优化:
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:463 |   📊 性能监控系统
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:464 |   💾 智能缓存管理
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:465 |   🔍 查询性能优化
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:466 |   🧪 系统压力测试
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:467 |   🏥 健康状态检查
+2025-08-02 17:03:36 | INFO     | __main__:show_system_info:468 | ======================================================================
+2025-08-02 17:03:36 | INFO     | __main__:main:502 | 🔧 初始化数据库连接...
+2025-08-02 17:03:36 | INFO     | core.database.connection:init_database:73 | 数据库表创建成功
+2025-08-02 17:03:36 | INFO     | core.database.connection:init_database:75 | 数据库连接初始化成功: localhost:5432
+2025-08-02 17:03:36 | WARNING  | core.database.connection:init_redis:100 | Redis初始化失败: Authentication required.，将使用内存存储
+2025-08-02 17:03:36 | INFO     | __main__:check_system_health:478 | ✅ 数据库连接正常
+2025-08-02 17:03:36 | WARNING  | __main__:check_system_health:485 | ⚠️ Redis连接失败，将以无缓存模式运行
+2025-08-02 17:03:36 | INFO     | __main__:initialize_system:75 | 🚀 Phase 2: 初始化核心功能系统...
+2025-08-02 17:03:36 | INFO     | __main__:initialize_system:85 | 🕷️ 初始化多网站采集引擎...
+2025-08-02 17:03:36 | INFO     | core.crawlers.crawler_engine:initialize:214 | 初始化多网站采集引擎...
+2025-08-02 17:03:36 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: bet365
+2025-08-02 17:03:36 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: bet365
+2025-08-02 17:03:36 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: williamhill
+2025-08-02 17:03:36 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: williamhill
+2025-08-02 17:03:36 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: pinnacle
+2025-08-02 17:03:36 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: pinnacle
+2025-08-02 17:03:36 | ERROR    | core.crawlers.crawler_engine:initialize:92 | 爬虫工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given
+2025-08-02 17:03:36 | ERROR    | core.crawlers.crawler_engine:initialize:232 | 工作器初始化失败 leisu: get_logger() takes 0 positional arguments but 1 was given
+2025-08-02 17:03:36 | INFO     | core.crawlers.crawler_engine:initialize:235 | 采集引擎初始化完成，活跃工作器: 3
+2025-08-02 17:03:36 | INFO     | __main__:initialize_system:91 | 🧠 初始化特征工程系统...
+2025-08-02 17:03:36 | INFO     | __main__:_initialize_feature_system:105 |   📊 初始化ELO评分系统...
+2025-08-02 17:03:36 | INFO     | __main__:_initialize_feature_system:113 |   ✅ ELO系统就绪: {'cached_ratings': 0, 'base_rating': 1500.0, 'home_advantage': 100.0}
+2025-08-02 17:03:36 | INFO     | __main__:_initialize_feature_system:117 |   ✅ 特征管道就绪: {'total_matches_with_features': 0, 'features_processed_last_7_days': 0, 'max_workers': 4, 'pipeline_status': 'active'}
+2025-08-02 17:03:36 | INFO     | __main__:initialize_system:95 | ⚡ 初始化性能优化系统...
+2025-08-02 17:03:36 | INFO     | __main__:_initialize_optimization_system:126 |   📊 初始化性能监控...
+2025-08-02 17:03:37 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-08-02 17:03:37 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-08-02 17:03:37 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid'
+2025-08-02 17:03:37 | INFO     | __main__:_initialize_optimization_system:128 |   ✅ 系统健康分数: 70
+2025-08-02 17:03:37 | INFO     | __main__:_initialize_optimization_system:132 |   ✅ 缓存系统就绪: 命中率 0%
+2025-08-02 17:03:37 | INFO     | __main__:_initialize_optimization_system:136 |   ✅ 查询优化器就绪: 已分析 0 个查询
+2025-08-02 17:03:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.ActiveSqlTransaction) CREATE INDEX CONCURRENTLY cannot run inside a transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_matches_date ON matches(match_date)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:03:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_matches_teams ON matches(home_team_id, away_team_id)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:03:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_odds_match ON odds_data(match_id)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:03:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_features_computed ON match_features(computed_at)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:03:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_team_stats_season ON team_stats(team_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:03:37 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:263 | ANALYZE失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: ANALYZE]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:03:37 | INFO     | __main__:_show_system_status:150 | ============================================================
+2025-08-02 17:03:37 | INFO     | __main__:_show_system_status:151 | 📊 Phase 2 系统状态
+2025-08-02 17:03:37 | INFO     | __main__:_show_system_status:152 | ============================================================
+2025-08-02 17:03:37 | INFO     | __main__:_show_system_status:153 | 🎯 活跃爬虫工作器: 3
+2025-08-02 17:03:37 | INFO     | __main__:_show_system_status:158 |   🟢 bet365: 可靠性 1.00
+2025-08-02 17:03:37 | INFO     | __main__:_show_system_status:158 |   🟢 williamhill: 可靠性 1.00
+2025-08-02 17:03:37 | INFO     | __main__:_show_system_status:158 |   🟢 pinnacle: 可靠性 1.00
+2025-08-02 17:03:37 | INFO     | __main__:_show_system_status:168 | ============================================================
+2025-08-02 17:03:37 | INFO     | __main__:main:526 | 📡 运行单次数据采集...
+2025-08-02 17:03:37 | ERROR    | __main__:main:618 | 程序运行失败: name 'time' is not defined
+2025-08-02 17:07:03 | WARNING  | core.utils.proxy_manager:__init__:300 | Redis不可用，代理池将仅使用内存存储
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:439 | ======================================================================
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:440 | 🏈 竞彩数据爬虫系统 - Phase 2 核心功能版
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:441 | ======================================================================
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:442 | 🌍 环境: development
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:443 | 🐛 调试模式: True
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:444 | 💾 数据库: localhost:5432
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:445 | 🔴 Redis: localhost:6379
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:446 | 🕷️ 爬虫并发: 16
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:447 | 🔗 代理池: 禁用
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:448 | 🎯 目标联赛: EPL, LA_LIGA, BUNDESLIGA, SERIE_A, LIGUE_1
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:449 | ======================================================================
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:450 | 🚀 Phase 2 新增功能:
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:451 |   ✨ 多网站采集引擎
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:452 |   ✨ 智能代理池管理
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:453 |   ✨ 数据质量验证和清洗
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:454 |   ✨ 多源数据聚合
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:455 |   ✨ 高级重试和错误处理
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:456 | 🧠 Phase 3 特征工程:
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:457 |   🎯 ELO评分系统
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:458 |   📈 球队状态分析
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:459 |   🔍 历史对战分析
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:460 |   ⚙️ 特征提取管道
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:461 |   🚀 AI模型数据接口
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:462 | ⚡ Phase 4 系统优化:
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:463 |   📊 性能监控系统
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:464 |   💾 智能缓存管理
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:465 |   🔍 查询性能优化
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:466 |   🧪 系统压力测试
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:467 |   🏥 健康状态检查
+2025-08-02 17:07:03 | INFO     | __main__:show_system_info:468 | ======================================================================
+2025-08-02 17:07:03 | INFO     | __main__:main:502 | 🔧 初始化数据库连接...
+2025-08-02 17:07:04 | INFO     | core.database.connection:init_database:73 | 数据库表创建成功
+2025-08-02 17:07:04 | INFO     | core.database.connection:init_database:75 | 数据库连接初始化成功: localhost:5432
+2025-08-02 17:07:04 | WARNING  | core.database.connection:init_redis:100 | Redis初始化失败: Authentication required.，将使用内存存储
+2025-08-02 17:07:04 | INFO     | __main__:check_system_health:478 | ✅ 数据库连接正常
+2025-08-02 17:07:04 | WARNING  | __main__:check_system_health:485 | ⚠️ Redis连接失败，将以无缓存模式运行
+2025-08-02 17:07:04 | INFO     | __main__:initialize_system:75 | 🚀 Phase 2: 初始化核心功能系统...
+2025-08-02 17:07:04 | INFO     | __main__:initialize_system:85 | 🕷️ 初始化多网站采集引擎...
+2025-08-02 17:07:04 | INFO     | core.crawlers.crawler_engine:initialize:214 | 初始化多网站采集引擎...
+2025-08-02 17:07:04 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: bet365
+2025-08-02 17:07:04 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: bet365
+2025-08-02 17:07:04 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: williamhill
+2025-08-02 17:07:04 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: williamhill
+2025-08-02 17:07:04 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: pinnacle
+2025-08-02 17:07:04 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: pinnacle
+2025-08-02 17:07:04 | INFO     | core.crawlers.crawler_engine:initialize:90 | 爬虫工作器初始化成功: leisu
+2025-08-02 17:07:04 | INFO     | core.crawlers.crawler_engine:initialize:230 | 工作器初始化成功: leisu
+2025-08-02 17:07:04 | INFO     | core.crawlers.crawler_engine:initialize:235 | 采集引擎初始化完成，活跃工作器: 4
+2025-08-02 17:07:04 | INFO     | __main__:initialize_system:91 | 🧠 初始化特征工程系统...
+2025-08-02 17:07:04 | INFO     | __main__:_initialize_feature_system:105 |   📊 初始化ELO评分系统...
+2025-08-02 17:07:04 | INFO     | __main__:_initialize_feature_system:113 |   ✅ ELO系统就绪: {'cached_ratings': 0, 'base_rating': 1500.0, 'home_advantage': 100.0}
+2025-08-02 17:07:04 | INFO     | __main__:_initialize_feature_system:117 |   ✅ 特征管道就绪: {'total_matches_with_features': 0, 'features_processed_last_7_days': 0, 'max_workers': 4, 'pipeline_status': 'active'}
+2025-08-02 17:07:04 | INFO     | __main__:initialize_system:95 | ⚡ 初始化性能优化系统...
+2025-08-02 17:07:04 | INFO     | __main__:_initialize_optimization_system:126 |   📊 初始化性能监控...
+2025-08-02 17:07:05 | ERROR    | core.database.connection:get_session:115 | 数据库操作失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-08-02 17:07:05 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:198 | 数据库连接测试失败: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2025-08-02 17:07:05 | ERROR    | core.monitoring.performance_monitor:get_database_metrics:226 | 获取数据库指标失败: 'QueuePool' object has no attribute 'invalid'
+2025-08-02 17:07:05 | INFO     | __main__:_initialize_optimization_system:128 |   ✅ 系统健康分数: 70
+2025-08-02 17:07:05 | INFO     | __main__:_initialize_optimization_system:132 |   ✅ 缓存系统就绪: 命中率 0%
+2025-08-02 17:07:05 | INFO     | __main__:_initialize_optimization_system:136 |   ✅ 查询优化器就绪: 已分析 0 个查询
+2025-08-02 17:07:05 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.ActiveSqlTransaction) CREATE INDEX CONCURRENTLY cannot run inside a transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_matches_date ON matches(match_date)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:07:05 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_matches_teams ON matches(home_team_id, away_team_id)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:07:05 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_odds_match ON odds_data(match_id)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:07:05 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_features_computed ON match_features(computed_at)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:07:05 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:255 | 索引创建失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_team_stats_season ON team_stats(team_id, season)]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:07:05 | WARNING  | core.optimization.query_optimizer:optimize_common_queries:263 | ANALYZE失败: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: ANALYZE]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-08-02 17:07:05 | INFO     | __main__:_show_system_status:150 | ============================================================
+2025-08-02 17:07:05 | INFO     | __main__:_show_system_status:151 | 📊 Phase 2 系统状态
+2025-08-02 17:07:05 | INFO     | __main__:_show_system_status:152 | ============================================================
+2025-08-02 17:07:05 | INFO     | __main__:_show_system_status:153 | 🎯 活跃爬虫工作器: 4
+2025-08-02 17:07:05 | INFO     | __main__:_show_system_status:158 |   🟢 bet365: 可靠性 1.00
+2025-08-02 17:07:05 | INFO     | __main__:_show_system_status:158 |   🟢 williamhill: 可靠性 1.00
+2025-08-02 17:07:05 | INFO     | __main__:_show_system_status:158 |   🟢 pinnacle: 可靠性 1.00
+2025-08-02 17:07:05 | INFO     | __main__:_show_system_status:158 |   🟢 leisu: 可靠性 1.00
+2025-08-02 17:07:05 | INFO     | __main__:_show_system_status:168 | ============================================================
+2025-08-02 17:07:05 | INFO     | __main__:main:526 | 📡 运行单次数据采集...
+2025-08-02 17:07:05 | ERROR    | __main__:main:618 | 程序运行失败: name 'time' is not defined
